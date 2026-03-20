@@ -12,11 +12,9 @@ Welcome to **Main_Repository**, a collection of projects and resources across mu
 | Folder | Description |
 |--------|-------------|
 | `DBMS` | Contains projects and scripts related to Database Management Systems concepts. |
-| `Flowchart` | Visual representations of algorithms and processes in flowchart format. |
 | `Java` | Java programs, practice exercises, and projects. |
 | `Microsoft Power Apps/WasteManagementTracker` | Power Apps project for waste management tracking solutions. |
 | `Python` | Python scripts, beginner to advanced examples, and utilities. |
-| `Sql` | SQL queries and database scripts for practice and projects. |
 | `Readme.md` | Repository documentation and overview. |
 
 ---
