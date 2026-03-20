@@ -13,7 +13,7 @@ Welcome to **Main_Repository**, a collection of projects and resources across mu
 |--------|-------------|
 | `DBMS` | Contains projects and scripts related to Database Management Systems concepts. |
 | `Java` | Java programs, practice exercises, and projects. |
-| `Microsoft Power Apps | Power Apps project for waste management tracking solutions. |
+| `Microsoft Power Apps` | Power Apps project for waste management tracking solutions. |
 | `Python` | Python scripts, beginner to advanced examples, and utilities. |
 | `Readme.md` | Repository documentation and overview. |
 
